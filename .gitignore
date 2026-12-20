@@ -1,0 +1,44 @@
+# Local game data, generated packages and traces
+/input/
+/out/
+/build/
+/original/
+/analysis/
+/signed/
+/old/
+/new/
+*.apk
+*.aab
+*.obb
+*.dex
+*.arsc
+*.so
+*.zip
+*.tmx
+*.log
+guest.js
+bank/
+Extra/
+
+# Signing identities and local settings
+private/
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.crt
+*.key
+*password*.txt
+.env
+.env.*
+local.properties
+
+# Local tools and caches
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/

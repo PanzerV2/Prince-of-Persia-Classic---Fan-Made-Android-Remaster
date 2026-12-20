@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; media-src 'self' file:; img-src 'self' file: data:; style-src 'unsafe-inline'; font-src 'self' file: data:">
+<title>Prince of Persia Classic</title>
+<style>
+@font-face{font-family:PrinceSerif;src:url('Extra/font/msmincho.ttf')}@font-face{font-family:PrinceSans;src:url('Extra/font/UbisoftText.ttf')}
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+body,html{width:100%;height:100%;padding:0;margin:0;background:#000;overflow:hidden;color:#f6dfa9}
+body{display:grid;place-items:center}
+canvas,video{position:absolute;inset:0;width:min(100vw,166.6666667vh);height:min(60vw,100vh);margin:auto;object-fit:contain}
+video{background:#000;z-index:2}
+#splash{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:radial-gradient(ellipse at 50% 80%,#18202e,#070810 68%);font-family:Georgia,serif}
+#splash[hidden],video[hidden],#skip[hidden]{display:none}
+#splash div{margin:auto;width:28px;height:28px;border:1px solid #766342;transform:rotate(45deg);display:grid;place-content:center}
+#splash div:before{content:'';height:12px;width:12px;background:#d7ac6e;animation:pulse 1.4s infinite alternate}
+@keyframes pulse{from{opacity:.2;transform:scale(.3)}to{opacity:1;transform:scale(1)}}
+#message{font-size:clamp(12px,3.8vh,19px);letter-spacing:.08em;margin:28px auto;max-width:84vw;line-height:1.55}
+button{color:#fff3ce;background:#130e09c9;border:1px solid #cfab69a6;border-radius:4px;padding:.7em 1.4em;font-size:clamp(12px,3.6vh,20px)}
+#skip{position:absolute;bottom:6%;right:6%;z-index:3}
+#save{position:absolute;bottom:2vh;left:8vw;right:8vw;text-align:center;padding:1em;background:#251909ee;color:#fff4d6;font:16px sans-serif;z-index:5;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="game" width="960" height="576" aria-label="Prince of Persia Classic"></canvas>
+<video id="movie" playsinline hidden></video><button id="skip" hidden>Skip</button>
+<aside id="save" hidden>Storage unavailable. Progress may be lost when you close the game.</aside>
+<section id="splash"><div></div><p id="message">Loading Prince of Persia Classic…</p><button id="again" hidden>Restart</button></section>
+<script src="inflate.js" defer></script><script src="guest.js" defer></script><script src="bank/00.js" defer></script>
+<script src="bank/01.js" defer></script>
+<script src="bank/02.js" defer></script>
+<script src="bank/03.js" defer></script>
+<script src="bank/04.js" defer></script>
+<script src="bank/05.js" defer></script>
+<script src="bank/06.js" defer></script>
+<script src="bank/07.js" defer></script>
+<script src="bank/08.js" defer></script>
+<script src="bank/09.js" defer></script>
+<script src="bank/10.js" defer></script>
+<script src="bank/11.js" defer></script>
+<script src="bank/12.js" defer></script>
+<script src="bank/13.js" defer></script>
+<script src="bank/14.js" defer></script>
+<script src="bank/15.js" defer></script>
+<script src="bank/16.js" defer></script>
+<script src="bank/17.js" defer></script>
+<script src="bank/18.js" defer></script>
+<script src="bank/19.js" defer></script>
+<script src="bank/20.js" defer></script>
+<script src="bank/21.js" defer></script>
+<script src="bank/22.js" defer></script>
+<script src="bank/23.js" defer></script>
+<script src="bank/24.js" defer></script>
+<script src="bank/25.js" defer></script>
+<script src="bank/26.js" defer></script>
+<script src="bank/27.js" defer></script>
+<script src="bank/28.js" defer></script>
+<script src="bank/29.js" defer></script>
+<script src="bank/30.js" defer></script>
+<script src="cpu.js" defer></script><script src="platform.js" defer></script><script src="ports.js" defer></script>
+<script src="gl.js" defer></script><script src="play.js" defer></script>
+</body></html>

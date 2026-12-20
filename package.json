@@ -1,0 +1,11 @@
+{
+  "name": "pop-classic-android-remaster",
+  "version": "1.4.0-test",
+  "private": true,
+  "description": "Headless checks for the PoP Classic Android compatibility runtime",
+  "scripts": {
+    "test": "node --test tests/probe.test.cjs"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": { "@napi-rs/canvas": "0.1.100" }
+}
